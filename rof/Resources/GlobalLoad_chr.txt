@@ -1,4 +1,4 @@
-14
+15
 liz,liz_chr
 skn,skn_chr
 mos,mos_chr
@@ -13,3 +13,4 @@ sdf,sdf_chr
 hss,hss_chr
 rea,rea_chr
 fgt_anims
+lu4,lu4_pikachu_preview
