@@ -1,4 +1,4 @@
-21
+18
 skt.skt
 skt,skt_chr
 rtn,rtn
@@ -17,6 +17,3 @@ bon,bon_chr
 bgm,oasis_chr
 gfo,gfo
 efr,soltemple_chr
-hdv,hdv_tidepool_preview
-gcb,gcb_fernback_preview
-axa,axa_ember_preview

@@ -1,4 +1,4 @@
-15
+18
 liz,liz_chr
 skn,skn_chr
 mos,mos_chr
@@ -14,3 +14,6 @@ hss,hss_chr
 rea,rea_chr
 fgt_anims
 lu4,lu4_pikachu_preview
+hdv,hdv_tidepool_preview
+gcb,gcb_fernback_preview
+axa,axa_ember_preview

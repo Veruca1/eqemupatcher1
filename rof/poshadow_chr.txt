@@ -1,4 +1,4 @@
-26
+25
 sgr,thegrey_chr
 btn,btn
 bts,bts
@@ -13,7 +13,6 @@ xhm,xhm
 ahm,ahm
 ahf,ahf
 she,she
-hdv,hdv
 sos,sos
 sdm,sdm_chr
 sdf,sdf_chr
