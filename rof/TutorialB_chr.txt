@@ -18,5 +18,5 @@ bgm,oasis_chr
 gfo,gfo
 efr,soltemple_chr
 hdv,hdv_tidepool_preview
-mrh,mrh_fernback_preview
+gcb,gcb_fernback_preview
 axa,axa_ember_preview
