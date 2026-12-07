@@ -17,6 +17,6 @@ bon,bon_chr
 bgm,oasis_chr
 gfo,gfo
 efr,soltemple_chr
-mcp,mcp_tidepool_preview
+hdv,hdv_tidepool_preview
 mrh,mrh_fernback_preview
 axa,axa_ember_preview
