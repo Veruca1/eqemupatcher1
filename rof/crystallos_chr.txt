@@ -1,4 +1,4 @@
-23
+24
 gum,gum
 glm,glm
 dke,dke
@@ -22,3 +22,4 @@ drv,drv_chr
 cst,cst
 onm,onm
 lu3,lu3_glassbone_jester_v4
+lu4,lu4_pikachu_preview
