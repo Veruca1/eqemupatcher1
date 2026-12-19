@@ -105526,3 +105526,161 @@
 88745	HAF	309463		-1		1	# Half Elf Female Leggings
 88746	HAF	309464	309465	-1		1	# Half Elf Female Boots
 #
+46701	L	87100					# SE1 Midnight Sleigh
+46701	LF	87110					# SE1 Midnight Sleigh
+46701	BAF	87236		-1			# SE1 Midnight Sleigh
+46701	BAM	87170		-1			# SE1 Midnight Sleigh
+46701	DAF	87232		-1			# SE1 Midnight Sleigh
+46701	DAM	87220		-1			# SE1 Midnight Sleigh
+46701	DKF	87157					# SE1 Midnight Sleigh
+46701	DKM	87148					# SE1 Midnight Sleigh
+46701	DWF	87123		-1			# SE1 Midnight Sleigh
+46701	DWM	87114					# SE1 Midnight Sleigh
+46701	ELF	87232		-1			# SE1 Midnight Sleigh
+46701	ELM	87220		-1			# SE1 Midnight Sleigh
+46701	ERF	87262		-1			# SE1 Midnight Sleigh
+46701	ERM	87224		-1			# SE1 Midnight Sleigh
+46701	FRF	87140					# SE1 Midnight Sleigh
+46701	FRM	87140					# SE1 Midnight Sleigh
+46701	GNF	87120					# SE1 Midnight Sleigh
+46701	GNM	87210		-1			# SE1 Midnight Sleigh
+46701	HAF	87232		-1			# SE1 Midnight Sleigh
+46701	HAM	87220		-1			# SE1 Midnight Sleigh
+46701	HIF	87232		-1			# SE1 Midnight Sleigh
+46701	HIM	87220		-1			# SE1 Midnight Sleigh
+46701	HOF	87130					# SE1 Midnight Sleigh
+46701	HOM	87186		-1			# SE1 Midnight Sleigh
+46701	IKF	87261		-1			# SE1 Midnight Sleigh
+46701	IKM	87207		-1			# SE1 Midnight Sleigh
+46701	KEF	87205		-1			# SE1 Midnight Sleigh
+46701	KEM	87184		-1			# SE1 Midnight Sleigh
+46701	OGF	87138					# SE1 Midnight Sleigh
+46701	OGM	87136					# SE1 Midnight Sleigh
+46701	TRF	87134					# SE1 Midnight Sleigh
+46701	TRM	87171		-1			# SE1 Midnight Sleigh
+46702	L	87101	87102				# SE1 Midnight Sleigh
+46702	BAF	87242	87243	-1			# SE1 Midnight Sleigh
+46702	BAM	87112	87113				# SE1 Midnight Sleigh
+46702	DAF	87234	87235	-1			# SE1 Midnight Sleigh
+46702	DAM	87222	87223	-1			# SE1 Midnight Sleigh
+46702	DKF	87158					# SE1 Midnight Sleigh
+46702	DKM	87149					# SE1 Midnight Sleigh
+46702	DWF	87124	87125				# SE1 Midnight Sleigh
+46702	DWM	87118	87119				# SE1 Midnight Sleigh
+46702	ELF	87234	87235	-1			# SE1 Midnight Sleigh
+46702	ELM	87222	87223	-1			# SE1 Midnight Sleigh
+46702	ERF	87174	87175				# SE1 Midnight Sleigh
+46702	ERM	87226	87227	-1			# SE1 Midnight Sleigh
+46702	FRF	87141	87142				# SE1 Midnight Sleigh
+46702	FRM	87141	87142				# SE1 Midnight Sleigh
+46702	GNF	87257	87258	-1			# SE1 Midnight Sleigh
+46702	GNM	87164	87165				# SE1 Midnight Sleigh
+46702	HAF	87234	87235	-1			# SE1 Midnight Sleigh
+46702	HAM	87222	87223	-1			# SE1 Midnight Sleigh
+46702	HIF	87234	87235	-1			# SE1 Midnight Sleigh
+46702	HIM	87222	87223	-1			# SE1 Midnight Sleigh
+46702	HOF	87166	87167				# SE1 Midnight Sleigh
+46702	HOM	87212	87213				# SE1 Midnight Sleigh
+46702	HUF	87242	87243	-1			# SE1 Midnight Sleigh
+46702	IKF	87190	87191	-1			# SE1 Midnight Sleigh
+46702	IKM	87254	87255	-1			# SE1 Midnight Sleigh
+46702	KEM	87182	87183	-1			# SE1 Midnight Sleigh
+46702	OGF	87250	87251				# SE1 Midnight Sleigh
+46702	OGM	87168	87169				# SE1 Midnight Sleigh
+46702	TRF	87178	87179				# SE1 Midnight Sleigh
+46702	TRM	87214	87215	-1			# SE1 Midnight Sleigh
+46703	L	87103	87104				# SE1 Midnight Sleigh
+46703	N	87150	87151	-1			# SE1 Midnight Sleigh
+46703	BAF	87103	87104	-1			# SE1 Midnight Sleigh
+46703	DAF	87103	87104	-1			# SE1 Midnight Sleigh
+46703	DAM	87103	87104	-1			# SE1 Midnight Sleigh
+46703	DWF	87162	87163	-1			# SE1 Midnight Sleigh
+46703	DWM	87218	87219	-1			# SE1 Midnight Sleigh
+46703	ELF	87103	87104	-1			# SE1 Midnight Sleigh
+46703	ELM	87103	87104	-1			# SE1 Midnight Sleigh
+46703	ERF	87103	87104	-1			# SE1 Midnight Sleigh
+46703	ERM	87228	87229	-1			# SE1 Midnight Sleigh
+46703	FRF	87143	87144	-1			# SE1 Midnight Sleigh
+46703	FRM	87143	87144				# SE1 Midnight Sleigh
+46703	HAF	87103	87104	-1			# SE1 Midnight Sleigh
+46703	HAM	87103	87104	-1			# SE1 Midnight Sleigh
+46703	HIF	87103	87104	-1			# SE1 Midnight Sleigh
+46703	HIM	87103	87104	-1			# SE1 Midnight Sleigh
+46703	HOF	87230	87231	-1			# SE1 Midnight Sleigh
+46703	IKF	87103	87104	-1			# SE1 Midnight Sleigh
+46703	IKM	87208	87209	-1			# SE1 Midnight Sleigh
+46703	KEM	87199	87200	-1			# SE1 Midnight Sleigh
+46703	OGF	87252	87253	-1			# SE1 Midnight Sleigh
+46703	OGM	87192	87193	-1			# SE1 Midnight Sleigh
+46703	TRF	87176	87177	-1			# SE1 Midnight Sleigh
+46703	TRM	87216	87217	-1			# SE1 Midnight Sleigh
+46704	L	87105	87106				# SE1 Midnight Sleigh
+46704	N	87152	87153				# SE1 Midnight Sleigh
+46704	FRF	87172	87173				# SE1 Midnight Sleigh
+46704	FRM	87172	87173				# SE1 Midnight Sleigh
+46704	OGM	87259	87260	-1			# SE1 Midnight Sleigh
+46704	TRF	87180	87181	-1			# SE1 Midnight Sleigh
+46705	L	87107				1	# SE1 Midnight Sleigh
+46705	LF	87111				1	# SE1 Midnight Sleigh
+46705	BAF	87237		-1		1	# SE1 Midnight Sleigh
+46705	BAM	87256		-1		1	# SE1 Midnight Sleigh
+46705	DAF	87233		-1		1	# SE1 Midnight Sleigh
+46705	DAM	87221		-1		1	# SE1 Midnight Sleigh
+46705	DKF	87159				1	# SE1 Midnight Sleigh
+46705	DKM	87154				1	# SE1 Midnight Sleigh
+46705	DWF	87126		-1		1	# SE1 Midnight Sleigh
+46705	DWM	87115				1	# SE1 Midnight Sleigh
+46705	ELF	87233		-1		1	# SE1 Midnight Sleigh
+46705	ELM	87221		-1		1	# SE1 Midnight Sleigh
+46705	ERF	87263		-1		1	# SE1 Midnight Sleigh
+46705	ERM	87225		-1		1	# SE1 Midnight Sleigh
+46705	FRF	87145					# SE1 Midnight Sleigh
+46705	FRM	87145					# SE1 Midnight Sleigh
+46705	GNF	87127				1	# SE1 Midnight Sleigh
+46705	GNM	87211		-1		1	# SE1 Midnight Sleigh
+46705	HAF	87233		-1		1	# SE1 Midnight Sleigh
+46705	HAM	87221		-1		1	# SE1 Midnight Sleigh
+46705	HIF	87233		-1		1	# SE1 Midnight Sleigh
+46705	HIM	87221		-1		1	# SE1 Midnight Sleigh
+46705	HOF	87131				1	# SE1 Midnight Sleigh
+46705	HOM	87187		-1		1	# SE1 Midnight Sleigh
+46705	IKF	87189		-1		1	# SE1 Midnight Sleigh
+46705	IKM	87188		-1		1	# SE1 Midnight Sleigh
+46705	KEF	87206		-1		1	# SE1 Midnight Sleigh
+46705	KEM	87185		-1		1	# SE1 Midnight Sleigh
+46705	OGF	87139				1	# SE1 Midnight Sleigh
+46705	OGM	87137				1	# SE1 Midnight Sleigh
+46705	TRF	87135				1	# SE1 Midnight Sleigh
+46705	TRM	87196		-1		1	# SE1 Midnight Sleigh
+46706	L	87108	87109			1	# SE1 Midnight Sleigh
+46706	N	87155	87156			1	# SE1 Midnight Sleigh
+46706	BAF	87240	87241	-1		1	# SE1 Midnight Sleigh
+46706	BAM	87201	87202	-1		1	# SE1 Midnight Sleigh
+46706	DAF	87238	87239	-1		1	# SE1 Midnight Sleigh
+46706	DAM	87246	87247	-1		1	# SE1 Midnight Sleigh
+46706	DKF	87160	87161			1	# SE1 Midnight Sleigh
+46706	DWF	87121	87122			1	# SE1 Midnight Sleigh
+46706	DWM	87116	87117			1	# SE1 Midnight Sleigh
+46706	ELF	87238	87239	-1		1	# SE1 Midnight Sleigh
+46706	ELM	87246	87247	-1		1	# SE1 Midnight Sleigh
+46706	ERF	87238	87239	-1		1	# SE1 Midnight Sleigh
+46706	ERM	87244	87245	-1		1	# SE1 Midnight Sleigh
+46706	FRF	87146	87147				# SE1 Midnight Sleigh
+46706	FRM	87146	87147				# SE1 Midnight Sleigh
+46706	GNF	87108	87109	-1		1	# SE1 Midnight Sleigh
+46706	GNM	87116	87117			1	# SE1 Midnight Sleigh
+46706	HAF	87238	87239	-1		1	# SE1 Midnight Sleigh
+46706	HAM	87246	87247	-1		1	# SE1 Midnight Sleigh
+46706	HIF	87238	87239	-1		1	# SE1 Midnight Sleigh
+46706	HIM	87246	87247	-1		1	# SE1 Midnight Sleigh
+46706	HOF	87128	87129			1	# SE1 Midnight Sleigh
+46706	HOM	87264	87265	-1		1	# SE1 Midnight Sleigh
+46706	HUF	87240	87241	-1		1	# SE1 Midnight Sleigh
+46706	IKF	87246	87247	-1		1	# SE1 Midnight Sleigh
+46706	IKM	87108	87109	-1		1	# SE1 Midnight Sleigh
+46706	KEF	87197	87198	-1		1	# SE1 Midnight Sleigh
+46706	KEM	87197	87198	-1		1	# SE1 Midnight Sleigh
+46706	OGF	87248	87249	-1		1	# SE1 Midnight Sleigh
+46706	OGM	87194	87195	-1		1	# SE1 Midnight Sleigh
+46706	TRF	87132	87133			1	# SE1 Midnight Sleigh
+46706	TRM	87203	87204	-1		1	# SE1 Midnight Sleigh
